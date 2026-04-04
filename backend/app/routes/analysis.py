@@ -1,7 +1,7 @@
 from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
-from app.database import get_db
-from app.models.analysis import Analysis
+from ..database import get_db
+from ..models.analysis import Analysis
 import ast
 import builtins
 import json

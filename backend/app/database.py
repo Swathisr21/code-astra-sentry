@@ -18,7 +18,7 @@ SessionLocal = sessionmaker(
 Base = declarative_base()
 
 
-# 🔥 THIS WAS MISSING
+#  THIS WAS MISSING
 def get_db():
     db = SessionLocal()
     try:

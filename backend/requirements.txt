@@ -5,4 +5,3 @@ pydantic==2.12.5
 pydantic-settings==2.13.1
 python-multipart==0.0.22
 python-dotenv==1.2.1
-greenlet==3.3.2
